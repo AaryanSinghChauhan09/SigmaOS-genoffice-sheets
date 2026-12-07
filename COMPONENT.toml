@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-genoffice-sheets"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "genoffice sheets component"
 upstream = []
