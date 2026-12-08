@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-genoffice-sheets — spreadsheet statistics CLI.
 //!
 //! Commands:

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 /// GenOffice Sheets: named range registry and column statistics engine.
 
 #[derive(Debug, Clone)]
