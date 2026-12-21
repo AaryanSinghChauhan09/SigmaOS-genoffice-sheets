@@ -7,7 +7,7 @@ description = "GenOffice Sheets: named range registry and column statistics engi
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["genoffice-sheets", "sigmaos-genoffice-sheets"]
 depends_on = []
 
 [maturity]
