@@ -3,7 +3,7 @@ name = "SigmaOS-genoffice-sheets"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "genoffice sheets component"
+description = "GenOffice Sheets: named range registry and column statistics engine"
 upstream = []
 
 [contract]

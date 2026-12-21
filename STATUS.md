@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** genoffice sheets component
+- **Description:** GenOffice Sheets: named range registry and column statistics engine
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-genoffice-sheets` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
