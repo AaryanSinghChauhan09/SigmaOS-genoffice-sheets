@@ -4,7 +4,7 @@ genoffice sheets component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `genoffice-sheets`, `sigmaos-genoffice-sheets`
 - **Maturity:** Implemented
 - **Language:** rust
 
