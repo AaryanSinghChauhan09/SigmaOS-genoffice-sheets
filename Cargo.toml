@@ -2,5 +2,5 @@
 name = "genoffice-sheets"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS GenOffice Sheets — AI-assisted spreadsheet engine"
+description = "GenOffice Sheets: named range registry and column statistics engine"
 license = "GPL-3.0-or-later"
