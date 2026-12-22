@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-sheets
 
-- **Description:** genoffice sheets component
+- **Description:** GenOffice Sheets: named range registry and column statistics engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~289 non-empty LOC
 - **Tests:** `tests/` present
